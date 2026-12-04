@@ -2,6 +2,8 @@
 
 一个面向前端求职作品集的轻量组件库，基于 **Vue 3 组合式 API + TypeScript + Vite** 构建。
 
+在线文档：https://zhuyimeng.github.io/vue-ui-library/
+
 ## 技术栈
 
 - Vue 3（`<script setup>` + 组合式 API）
