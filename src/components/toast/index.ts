@@ -1,3 +1,4 @@
+<script setup lang="ts">
 import Toast from './Toast.vue'
 import { toastManager } from './toastManager'
 
