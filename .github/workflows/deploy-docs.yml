@@ -20,19 +20,13 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - name: Clone latest Gitee Pages artifact
+        run: git clone --depth 1 --branch gh-pages https://gitee.com/Zheng_Hao_Yu/vue-ui-library.git gitee-pages
 
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-
-      - name: Install dependencies
-        run: npm install
-
-      - name: Build docs
-        run: npm run docs:build
+      - name: Prepare Pages artifact
+        run: |
+          mkdir -p docs/.vitepress/dist
+          cp -r gitee-pages/. docs/.vitepress/dist/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
