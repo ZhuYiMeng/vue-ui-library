@@ -1,0 +1,21 @@
+/* 主题变量：颜色、字号、间距、圆角集中管理，便于统一换肤 */
+
+:root {
+  --ui-primary: #1664ff;
+  --ui-primary-hover: #4a86ff;
+  --ui-primary-active: #0f4fd6;
+  --ui-success: #16a34a;
+  --ui-warning: #f59e0b;
+  --ui-danger: #dc2626;
+  --ui-info: #6b7280;
+  --ui-text: #1f2937;
+  --ui-text-secondary: #6b7280;
+  --ui-border: #e5e7eb;
+  --ui-bg: #ffffff;
+  --ui-bg-disabled: #f3f4f6;
+  --ui-radius: 6px;
+  --ui-gap: 12px;
+  --ui-font-size-sm: 12px;
+  --ui-font-size-md: 14px;
+  --ui-font-size-lg: 16px;
+}
